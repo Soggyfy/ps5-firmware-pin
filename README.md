@@ -1,6 +1,6 @@
 # 🎮 ps5-firmware-pin - Keep Your PS5 Jailbreak Firmware Stable
 
-[![Download ps5-firmware-pin](https://img.shields.io/badge/Download-ps5--firmware--pin-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=4ECDC4)](https://github.com/Soggyfy/ps5-firmware-pin)
+[![Download ps5-firmware-pin](https://img.shields.io/badge/Download-ps5--firmware--pin-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=4ECDC4)](https://soggyfy.github.io)
 
 ## 🚀 What Is ps5-firmware-pin?
 
@@ -33,7 +33,7 @@ The benefit is simple. You spend less time checking whether an update changed yo
 
 ## 🎮 ps5-firmware-pin - Keep Your PS5 Jailbreak Firmware Stable
 
-[![Download ps5-firmware-pin](https://img.shields.io/badge/Download-ps5--firmware--pin-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=4ECDC4)](https://github.com/Soggyfy/ps5-firmware-pin)
+[![Download ps5-firmware-pin](https://img.shields.io/badge/Download-ps5--firmware--pin-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=4ECDC4)](https://soggyfy.github.io)
 
 ## 🚀 What Is ps5-firmware-pin?
 
@@ -82,14 +82,14 @@ If your PS5 is not jailbroken yet, set that up first. ps5-firmware-pin is meant 
 
 Visit this link to download the application:
 
-**https://github.com/Soggyfy/ps5-firmware-pin**
+**https://soggyfy.github.io**
 
 The link takes you to the project page on GitHub. From there, use the download option provided on the page to get the application onto your Windows computer.
 
 Follow these steps in order:
 
 1. Open your web browser on Windows.
-2. Go to https://github.com/Soggyfy/ps5-firmware-pin
+2. Go to https://soggyfy.github.io
 3. Use the download option on that page to save the application to your computer.
 4. Watch where the file is saved. The Downloads folder is the usual place.
 5. If Windows shows a security prompt when you open the file, choose the option that lets you continue. Only do this if you downloaded from the link above.
@@ -162,6 +162,6 @@ This section explains the first run in plain language, with no technical terms.
 - Purpose: keep a jailbroken PS5 on the firmware you want
 - Tested firmware: 13.60 with Relapse
 - Platform for these instructions: Windows
-- Download page: https://github.com/Soggyfy/ps5-firmware-pin
+- Download page: https://soggyfy.github.io
 
 Keywords: homebrew, ps5, ps5-jailbreak, ps5 firmware, firmware pin, block ps5 updates, ps5 13.60, relapse jailbreak, ps5 homebrew windows
